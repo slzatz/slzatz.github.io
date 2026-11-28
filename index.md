@@ -1,7 +1,6 @@
-# Home for some semi-permanent documentation so I can remember what I did
+# slzatz old stuff
 
-Will cover:
-
+# Old stuff
 - listmanger
 - echo sonos
 - [display_info_photos.py](/display_info_photos)
